@@ -3,7 +3,7 @@ module github.com/fiwon123/cthrone
 go 1.26.10
 
 require (
-	fyne.io/fyne/v2 v2.8.2
+	fyne.io/fyne/v2 v2.8.3
 	github.com/ebitengine/oto/v3 v3.5.1
 	github.com/fyne-io/image v0.1.1
 	github.com/gorilla/websocket v1.5.3
